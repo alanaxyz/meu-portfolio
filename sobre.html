@@ -1,40 +1,95 @@
 <!doctype html>
-<html lang="en">
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Saiba mais sobre Alana Matos, estudante de Ciência da Computação e desenvolvedora em formação."
+    />
+    <meta name="theme-color" content="#f8f5f1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
-    <title>Sobre mim</title>
+    <title>Sobre mim — Alana Matos</title>
   </head>
   <body>
-    <div class="container">
-      <header>
-        <img src="img/foto-portfolio.jpg" alt="alana" class="avatar" />
-        <h2>Alana Matos</h2>
-        <p>Desenvolvedor Front-End no programa Trilhas</p>
-      </header>
-
-      <div class="descricao-sobre">
-        <p>
-          Sou uma desenvolvedora e estudante de Ciência da Computação. Tenho
-          grande interesse em desenvolvimento Front-End e venho aprimorando meus
-          conhecimentos em tecnologias como HTML, CSS, JavaScript e React. Busco
-          constantemente aprender novas ferramentas e evoluir minhas habilidades
-          por meio de projetos e estudos práticos. Atualmente, meu objetivo é
-          conquistar uma oportunidade de estágio na área de tecnologia, onde eu
-          possa colocar meus conhecimentos em prática, contribuir com projetos
-          reais e continuar crescendo profissionalmente como desenvolvedora.
-        </p>
-      </div>
-      <div class="links">
-        <a href="https://github.com/alanaxyz">
-          <img src="img/github.png" alt="" />
-        </a>
-
-        <a href="https://www.linkedin.com/in/alana-matos-845b49441/">
-          <img src="img/linkedin.png" alt="" />
-        </a>
-      </div>
+    <div class="site-shell">
+      <nav class="topbar" aria-label="Navegação principal">
+        <a class="wordmark" href="index.html">alana<span>.</span></a>
+        <div class="nav-links">
+          <a href="index.html">Início</a
+          ><a class="active" href="sobre.html">Sobre mim</a
+          ><a href="projetos.html">Projetos</a>
+        </div>
+        <a class="nav-cta" href="projetos.html"
+          >Meus projetos <span aria-hidden="true">↗</span></a
+        >
+      </nav>
+      <main class="inner-page about-page">
+        <header class="page-heading">
+          <p class="eyebrow">PRAZER, SOU A ALANA</p>
+          <h1>
+            Curiosa por natureza,<br /><span>criando meu caminho</span> na
+            tecnologia.
+          </h1>
+          <p>Um pouco da pessoa por trás dos projetos.</p>
+        </header>
+        <section class="about-layout">
+          <div class="about-photo-wrap">
+            <img
+              src="img/foto-portfolio.jpg"
+              class="about-photo"
+              alt="Alana Matos"
+            /><span class="about-photo-note">oi, mundo! ✳</span>
+          </div>
+          <div class="about-copy">
+            <p class="about-lead">
+              Sou estudante de Ciência da Computação e desenvolvedora front-end
+              em formação.
+            </p>
+            <p>
+              Minha jornada na programação começou com curiosidade e vontade de
+              entender como as coisas funcionam. No programa Trilhas Inova, fui
+              ampliando meus conhecimentos e aprendendo a transformar ideias em
+              páginas e experiências digitais.
+            </p>
+            <p>
+              Tenho estudado HTML, CSS, JavaScript, TypeScript e React. Gosto de
+              aprender fazendo: cada projeto é uma oportunidade de experimentar,
+              resolver problemas e descobrir algo novo.
+            </p>
+            <p>
+              Agora, quero seguir evoluindo e encontrar uma oportunidade de
+              estágio em tecnologia para colaborar com uma equipe, contribuir
+              com projetos reais e continuar crescendo.
+            </p>
+            <div class="about-actions">
+              <a class="button button-primary" href="projetos.html"
+                >Conheça meus projetos ↗</a
+              ><a
+                class="text-link"
+                href="https://drive.google.com/drive/folders/1CboG0nWKLACqYIu38V42iE_VFBMqQAy9?usp=sharing"
+                >Ver meus certificados ↗</a
+              >
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <a class="wordmark" href="index.html">alana<span>.</span></a>
+        <p>Feito com carinho por Alana Matos · 2026</p>
+        <div>
+          <a href="https://github.com/alanaxyz">GitHub ↗</a
+          ><a href="https://www.linkedin.com/in/alana-matos-845b49441/"
+            >LinkedIn ↗</a
+          >
+        </div>
+      </footer>
     </div>
   </body>
 </html>
